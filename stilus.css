@@ -80,6 +80,7 @@ nav ul li a:hover {
 }
 
 aside {
+    text-align: justify;
     color: black;
     grid-area: as;
     background-color: white;
@@ -103,6 +104,7 @@ aside p {
 }
 
 article{
+    
     grid-area: ar;
     overflow-x: auto;
 }
@@ -158,17 +160,24 @@ thead th:last-child {
     text-align: right;
 }
 
+tbody tr td p{
+    text-align: justify;
+}
+
 tbody tr {
     background-color: white;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 tbody tr:hover {
+    background-color: #1b1f2c;
+    color: white;
     transform: translateY(-2px);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    transition: 0.4s;
 }
 
-tbody tr td {
+tbody tr td {  
     padding: 16px;
     vertical-align: middle;
     border-top: 1px solid rgba(255, 255, 255, 0.05);
