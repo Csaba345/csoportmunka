@@ -200,6 +200,19 @@ tbody tr td:last-child {
     border-bottom-right-radius: 10px;
 }
 
+tbody a{
+    text-decoration: none;
+    color: black;
+}
+
+tbody a:hover{
+    background-color: #1b1f2c;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    transition: 0.4s;
+}
+
 .cim{
     font-size: 20px;
     font-size: 1.1rem;
