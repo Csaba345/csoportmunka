@@ -6,6 +6,9 @@
 - Profil - felhasználóknak - Csabi
 - Kosár - a megvásárolni kívánt termékeknek - Roli
 
+## Formázások
+- css-es - Brigi
+
 ### Főoldal drótváz
 
 ![Drótváz](drotvazak/csoportmunka.drawio.png)

@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "h h h"
+    "n n n"
+    "as ar ar"
+    "f f f";
+    border: 2px solid black;
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+}
+
+header{
+    grid-area: h;
+
+}
+
+nav{
+    grid-area: n;
+}
+
+aside{
+    grid-area: as;
+}
+
+article{
+    grid-area: ar;
+}
+
+article img{
+    max-width: 200px;
+}
+
+footer{
+    grid-area: f;
+}
