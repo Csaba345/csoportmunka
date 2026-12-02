@@ -3,7 +3,7 @@
 }
 
 body{
-
+    
 }
 
 main{
@@ -21,7 +21,7 @@ main{
 
 header{
     grid-area: h;
-
+    text-align: center;
 }
 
 nav{
@@ -40,6 +40,20 @@ article img{
     max-width: 200px;
 }
 
+tbody tr td{
+    text-align: center;
+}
+
+.cim{
+    font-size: 20px;
+}
+
+tbody p{
+    text-align: justify;
+    padding: 10px;
+}
+
 footer{
     grid-area: f;
+    text-align: center;
 }
