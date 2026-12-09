@@ -91,18 +91,61 @@ aside {
     align-self: start;
 }
 
-aside img {
-    width: 100px;
-    height: 100px;
+.valaszt{
+    background-color: #11131a;
+}
+
+aside div img {
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     object-fit: cover;
-    margin-bottom: 12px;
+    margin: 10px auto;
     border: 2px solid #1b1f2c;
+    display: block;
 }
 
 aside h3 {
     font-size: 1.1rem;
     color: #1b1f2c;
+    margin-bottom: 10px;
+}
+
+aside form {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}
+
+aside label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}
+
+aside input[type="file"] {
+    font-size: 0.85rem;
+    width: 100%;
+}
+
+aside button[type="submit"] {
+    background-color: #1b1f2c;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+aside button[type="submit"]:hover {
+    background-color: var(--gold, #d4af37);
+    color: black;
+    transform: translateY(-1px);
 }
 
 article {
@@ -114,60 +157,56 @@ article {
 }
 
 article h2 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
     color: #1b1f2c;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
     padding-bottom: 5px;
     border-bottom: 2px solid #1b1f2c;
 }
 
-article h3 {
-    font-size: 1.1rem;
-    color: #333;
-    margin-top: 15px;
-    margin-bottom: 5px;
-}
-
-/* Űrlap elemek stílusai */
+/* Űrlap elemek stílusai az article-ben */
 article label {
     display: inline-block;
     font-weight: 600;
     margin-top: 10px;
-    margin-bottom: 5px;
+    margin-bottom: 4px;
     color: #333;
+    font-size: 0.95rem;
 }
 
 article input[type="text"],
-article input[type="email"] {
+article input[type="email"],
+article input[type="tel"] {
     width: 100%;
-    padding: 10px 12px;
-    margin-bottom: 12px;
+    padding: 9px 12px;
+    margin-bottom: 6px;
     border: 1px solid #ccc;
     border-radius: 8px;
-    font-size: 1rem;
+    font-size: 0.95rem;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 article input[type="text"]:focus,
-article input[type="email"]:focus {
+article input[type="email"]:focus,
+article input[type="tel"]:focus {
     outline: none;
     border-color: #1b1f2c;
     box-shadow: 0 0 5px rgba(27, 31, 44, 0.3);
 }
 
-/* Gombok stílusa */
+/* Küldés és Törlés gombok stílusa */
 article input[type="submit"],
 article input[type="reset"] {
     background-color: #1b1f2c;
     color: white;
     border: none;
-    padding: 10px 20px;
-    font-size: 1rem;
+    padding: 8px 16px;
+    font-size: 0.9rem;
     font-weight: 600;
     border-radius: 8px;
     cursor: pointer;
-    margin-right: 10px;
-    margin-top: 10px;
+    margin-right: 8px;
+    margin-top: 12px;
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
