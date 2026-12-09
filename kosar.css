@@ -218,6 +218,26 @@ tbody tr td:last-child {
     color: var(--gold);
 }
 
+
+tbody tr.vegosszeg-sor td {
+
+    border: none;
+    background-color: transparent;
+    padding-top: 20px;
+}
+
+tbody tr.vegosszeg-sor td:nth-child(3) {
+    text-align: right;
+    font-weight: bold;
+    color: black;
+}
+
+tbody tr.vegosszeg-sor td:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: black;
+}
+
 footer {
     grid-area: f;
     text-align: center;
