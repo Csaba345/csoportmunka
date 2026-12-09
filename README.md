@@ -25,3 +25,4 @@
  ![Drótváz](drotvazak/felhasznalo.drawio.png)
 
 https://csaba345.github.io/csoportmunka/
+https://github.com/Csaba345/csoportmunka.git
