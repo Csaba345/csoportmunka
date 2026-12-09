@@ -1,71 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hu">
-<head>
-    <meta charset="UTF-8">
-    <meta name="description" content="webáruház">
-    <meta name="keywords" content="luxus autók webáruház">
-    <meta name="author" content="Csaba, Brigi, Roland">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="webáruház" />
+    <meta name="keywords" content="luxus autók webáruház" />
+    <meta name="author" content="Csaba, Brigi, Roland" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Csaba</title>
-    <link rel="stylesheet" href="profil.css">
-</head>
-<body>
+    <link rel="stylesheet" href="profil.css" />
+  </head>
+  <body>
     <main>
-        <header>
-            <h1>Profil oldal</h1>
-        </header>
-        <nav>
-            <ul>
-                <li> <a href="index.html">Főoldal</a></li>
-                <li><a href="termkek.html">Termék oldal</a></li>
-                <li><a href="profil.html">Profil oldal</a></li>
-                <li><a href="kosar.html">Kosár</a></li>
-            </ul>
-        </nav>
-        <aside>
-            <h3>Felhasználó név: </h3>
-            <!--  -->
-            <div>
-                <img src="" alt="">
-            </div>
-            <form action="/feltoltes" method="post" enctype="multipart/form-data">
-            <label for="kep">Válassz egy képet:</label>
-            <input type="file" id="kep" name="kep" accept="image/*">
-            <button type="submit">Feltöltés</button>
-            </form>
-        </aside>
-        <article>
+      <header>
+        <h1>Profil oldal</h1>
+      </header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="termkek.html">Termék oldal</a></li>
+          <li><a href="profil.html">Profil oldal</a></li>
+          <li><a href="kosar.html">Kosár</a></li>
+        </ul>
+      </nav>
+      <aside>
+        <h3>Felhasználó név:</h3>
+        <!--  -->
+        <div>
+          <img src="" alt="" />
+        </div>
+        <form action="/feltoltes" method="post" enctype="multipart/form-data">
+          <label for="kep">Válassz egy képet:</label>
+          <input type="file" id="kep" name="kep" accept="image/*" />
+          <button type="submit">Feltöltés</button>
+        </form>
+      </aside>
+      <article>
         <div class="adatok">
-            <h2>Adatok</h2>
+          <h2>Adatok</h2>
 
-                <label for="Vnev">Vezetéknév: </label><br>
-                <input type="text" id="Vnev" name="Vnev" value="">
-                <label for="Knev">Keresztnév: </label>
-                <input type="text" name="Knev" id="Knev"required>
+          <label for="Vnev">Vezetéknév: </label><br />
+          <input type="text" id="Vnev" name="Vnev" value="" />
+          <label for="Knev">Keresztnév: </label>
+          <input type="text" name="Knev" id="Knev" required />
 
-                <label for="Tszám">Telefonszám:</label>
-                <input type="tel" id="Tszám" name="Tszám">
-                <label for="Aemail">Eamil: </label>
-                <input type="email" id="Aemail" name="Aemail"required>
+          <label for="Tszám">Telefonszám:</label>
+          <input type="tel" id="Tszám" name="Tszám" />
+          <label for="Aemail">Eamil: </label>
+          <input type="email" id="Aemail" name="Aemail" required />
 
-                <label for="Lhely">Lakóhely:</label>
-                <input type="text">
-                <label for="Iszam">Irányitószám: </label>
-                <input type="text">
-                <input type="submit" value="Küldés">
-                <input type="reset" value="Törlés">
-            </div>
-            <div class="Szálítás">
-            <h2>Szálítás cím</h2>
-                <label for="Iszam2">Irányitószám</label>
-                <input type="text">
-                <label for="UtHaSzam">Utca,házszám:</label>
-                <input type="text">
-                <input type="submit" value="Küldés">
-                <input type="reset" value="Törlés">
-            </div>
-        </article>
-        <footer></footer>
+          <label for="Lhely">Lakóhely:</label>
+          <input type="text" />
+          <label for="Iszam">Irányitószám: </label>
+          <input type="text" />
+          <input type="submit" value="Küldés" />
+          <input type="reset" value="Törlés" />
+        </div>
+        <div class="Szálítás">
+          <h2>Szálítás cím</h2>
+          <label for="Iszam2">Irányitószám</label>
+          <input type="text" />
+          <label for="UtHaSzam">Utca,házszám:</label>
+          <input type="text" />
+          <input type="submit" value="Küldés" />
+          <input type="reset" value="Törlés" />
+        </div>
+      </article>
+      <footer></footer>
     </main>
-</body>
+  </body>
 </html>
