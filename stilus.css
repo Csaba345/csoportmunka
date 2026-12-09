@@ -58,7 +58,7 @@ nav ul {
     list-style: none;
     display: grid;
     justify-content: center;
-    grid-template-columns: 0.5fr 0.5fr 0.5fr;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 0.5fr;
 }
 
 nav ul li a {
