@@ -67,9 +67,7 @@ nav ul {
     list-style: none;
     display: grid;
     justify-content: center;
-    grid-template-columns: repeat(4, auto);
-    gap: 10px;
-    padding: 0;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 0.5fr;
 }
 
 nav ul li a {
@@ -84,9 +82,9 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: rgb(244, 244, 247);
-    background-color: rgb(26, 26, 71);
-    border-color: white;
+    color: navy;
+    background-color: transparent;
+    border-color: navy;
     transform: translateY(-1px);
 }
 
@@ -220,7 +218,7 @@ tbody tr td:last-child {
 
 
 tbody tr.vegosszeg-sor td {
-
+    text-align: right;
     border: none;
     background-color: transparent;
     padding-top: 20px;

@@ -3,7 +3,7 @@
 }
 
 body{
-    background: radial-gradient(circle at top, #1d2230 0%, var(--bg-dark) 65%);
+    background: #1d2230;
     font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
     min-height: 100vh;
