@@ -5,6 +5,8 @@
 - Főoldal - termékeknek - Brigi
 - Profil - felhasználóknak - Csabi
 - Kosár - a megvásárolni kívánt termékeknek - Roli
+- termek.html - Brigi
+- összes css - Brigi
 
 ## Formázások
 - css-es - Brigi
@@ -22,3 +24,4 @@
 ### Felhasználó drótváz
  ![Drótváz](drotvazak/felhasznalo.drawio.png)
 
+https://csaba345.github.io/csoportmunka/
