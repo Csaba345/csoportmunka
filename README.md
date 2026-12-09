@@ -5,6 +5,8 @@
 - Főoldal - termékeknek - Brigi
 - Profil - felhasználóknak - Csabi
 - Kosár - a megvásárolni kívánt termékeknek - Roli
+- termek.html - Brigi
+- összes css - Brigi
 
 ## Formázások
 - css-es - Brigi
