@@ -23,33 +23,43 @@
             </ul>
         </nav>
         <aside>
-            <img src="" alt="">
             <h3>Felhasználó név: </h3>
+            <canvas id="myCanvas" width="200" height="100" style="border:1px solid #000000;"></canvas>
+            <form action="/feltoltes" method="post" enctype="multipart/form-data">
+            <label for="kep">Válassz egy képet:</label>
+            <input type="file" id="kep" name="kep" accept="image/*">
+            <button type="submit">Feltöltés</button>
+            </form>
         </aside>
         <article>
         <div class="adatok">
             <h2>Adatok</h2>
 
                 <label for="Vnev">Vezetéknév: </label><br>
-                <input type="text" id="Vnev" name="Vnev"required>
+                <input type="text" id="Vnev" name="Vnev" value="">
                 <label for="Knev">Keresztnév: </label>
                 <input type="text" name="Knev" id="Knev"required>
-                <label for="Unev">Utónév:</label>
-                <input type="text" id="Unev" name="Unev"required>
-                <input type="submit" value="Küldés">
-                <input type="reset" value="Törlés">
 
-                <h3>Telefonszám: </h3>
+                <label for="Tszám">Telefonszám:</label>
+                <input type="tel" id="Tszám" name="Tszám">
                 <label for="Aemail">Eamil: </label>
                 <input type="email" id="Aemail" name="Aemail"required>
 
-                <h3>Lakóhely: </h3>
-                <h3>Irányitószám: </h3>
+                <label for="Lhely">Lakóhely:</label>
+                <input type="text">
+                <label for="Iszam">Irányitószám: </label>
+                <input type="text">
+                <input type="submit" value="Küldés">
+                <input type="reset" value="Törlés">
             </div>
             <div class="Szálítás">
             <h2>Szálítás cím</h2>
-                <h3>Irányitószám: </h3>
-                <h3>Utca,házszám: </h3>
+                <label for="Iszam2">Irányitószám</label>
+                <input type="text">
+                <label for="UtHaSzam">Utca,házszám:</label>
+                <input type="text">
+                <input type="submit" value="Küldés">
+                <input type="reset" value="Törlés">
             </div>
         </article>
         <footer></footer>
