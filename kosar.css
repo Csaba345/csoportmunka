@@ -129,6 +129,12 @@ article img{
     border: 1px solid #ddd;
 }
 
+tbody tr td span {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
 table {
     width: 100%;
     border-collapse: separate;
