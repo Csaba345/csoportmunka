@@ -117,7 +117,9 @@ article {
     row-gap: 28px; 
     column-gap: 28px; 
 }
-
+h2{
+    text-align: center;
+}
 .user-row {
     display: grid;
     grid-template-columns: repeat(3, 185px); 
